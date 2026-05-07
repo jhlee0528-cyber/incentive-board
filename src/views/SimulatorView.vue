@@ -162,25 +162,25 @@ calculate();
         <div class="rounded-lg bg-white p-6 shadow">
           <h2 class="mb-4 text-lg font-bold text-gray-900">상세 내역</h2>
           <div class="space-y-3">
-            <div class="flex justify-between border-b border-gray-100 pb-3">
+            <div class="flex items-start justify-between gap-3 border-b border-gray-100 pb-3">
               <span class="text-gray-600">추가 유료 학생 수</span>
-              <span class="font-semibold text-gray-900">{{ formatStudentCount(simulation.additionalStudents) }}</span>
+              <span class="shrink-0 font-semibold text-gray-900">{{ formatStudentCount(simulation.additionalStudents) }}</span>
             </div>
-            <div class="flex justify-between border-b border-gray-100 pb-3">
+            <div class="flex items-start justify-between gap-3 border-b border-gray-100 pb-3">
               <span class="text-gray-600">추가 월 매출</span>
-              <span class="font-semibold text-gray-900">{{ formatCurrency(simulation.additionalRevenue) }}</span>
+              <span class="shrink-0 font-semibold text-gray-900">{{ formatCurrency(simulation.additionalRevenue) }}</span>
             </div>
-            <div class="flex justify-between border-b border-gray-100 pb-3">
+            <div class="flex items-start justify-between gap-3 border-b border-gray-100 pb-3">
               <span class="text-gray-600">첫 달 유치수당 (40%)</span>
-              <span class="font-bold text-profit-600">{{ formatCurrency(simulation.firstMonthAcquisition) }}</span>
+              <span class="shrink-0 font-bold text-profit-600">{{ formatCurrency(simulation.firstMonthAcquisition) }}</span>
             </div>
-            <div class="flex justify-between border-b border-gray-100 pb-3">
-              <span class="text-gray-600">둘째 달 이후 유지수당 증가</span>
-              <span class="font-bold text-blue-600">{{ formatCurrency(simulation.maintenanceIncrease) }}</span>
+            <div class="flex items-start justify-between gap-3 border-b border-gray-100 pb-3">
+              <span class="text-gray-600">유지수당 증가 (2달~)</span>
+              <span class="shrink-0 font-bold text-blue-600">{{ formatCurrency(simulation.maintenanceIncrease) }}</span>
             </div>
-            <div class="flex justify-between">
-              <span class="text-gray-600">둘째 달 이후 예상 월 유지수당</span>
-              <span class="text-lg font-bold text-gray-900">{{ formatCurrency(simulation.newMonthlyMaintenance) }}</span>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-gray-600">월 유지수당 (2달~)</span>
+              <span class="shrink-0 text-lg font-bold text-gray-900">{{ formatCurrency(simulation.newMonthlyMaintenance) }}</span>
             </div>
           </div>
         </div>
